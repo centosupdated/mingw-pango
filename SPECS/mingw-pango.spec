@@ -15,7 +15,7 @@ Source0:        http://download.gnome.org/sources/pango/%{release_version}/pango
 Patch1001:      pango-enable-delay-load-of-freetype-and-fontconfig.patch
 
 BuildArch:      noarch
-ExclusiveArch:  %{ix86} x86_64
+ExclusiveArch:  %{ix86} x86_64 %{arm}
 
 BuildRequires:  mingw32-filesystem >= 95
 BuildRequires:  mingw32-gcc
